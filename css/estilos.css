@@ -6,12 +6,12 @@
 /* ---------- 1. Variables (los colores y medidas del sitio) ---------- */
 :root {
     /* Colores */
-    --pasto-hondo: #1B3024;   /* verde de pradera en sombra: fondos oscuros */
-    --pasto:       #2F5340;   /* verde medio */
-    --ocre:        #D69A2D;   /* pasto seco: color de acento */
-    --cuero:       #8A5A34;   /* cuero: acento secundario */
-    --tinta:       #221C16;   /* texto principal */
-    --tinta-suave: #5C544B;   /* texto secundario */
+    --pasto-hondo: #112b1c;   /* verde de pradera en sombra: fondos oscuros */
+    --pasto:       #3e7758;   /* verde medio */
+    --ocre:        #ce9f48;   /* pasto seco: color de acento */
+    --cuero:       #d78d4f;   /* cuero: acento secundario */
+    --tinta:       #5b452f;   /* texto principal */
+    --tinta-suave: #5d5144;   /* texto secundario */
     --hueso:       #FAFAF8;   /* fondo de la página */
     --borde:       #E2DFD7;   /* líneas y bordes */
     --blanco:      #FFFFFF;
