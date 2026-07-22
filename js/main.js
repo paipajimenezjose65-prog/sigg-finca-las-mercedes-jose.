@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", function () {
             evento.preventDefault();
 
             const nombre = enlace.querySelector(".modulo__nombre").textContent;
-            alert("El módulo «" + nombre + "» todavía está en construcción.");
+            alert("El módulo «" + nombre + "» se esta realizando en este momento.");
         });
     });
 
