@@ -391,8 +391,6 @@ button:focus-visible {
     font-size: 13px;
     text-align: right;
 }
-
-/* ---------- 9. Pie ---------- */
 .pie {
     display: flex;
     flex-wrap: wrap;
@@ -406,8 +404,6 @@ button:focus-visible {
     font-family: var(--dato);
     font-size: 12px;
 }
-
-/* ---------- 10. Pantallas pequeñas ---------- */
 @media (max-width: 900px) {
     .modulos {
         grid-template-columns: repeat(2, 1fr);
@@ -449,8 +445,6 @@ button:focus-visible {
         padding: 56px 24px;
     }
 }
-
-/* ---------- 11. Respetar a quien prefiere menos movimiento ---------- */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
@@ -460,3 +454,4 @@ button:focus-visible {
         transition: none !important;
     }
 }
+
